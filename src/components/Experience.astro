@@ -1,7 +1,23 @@
 ---
 import Section from './Section.astro';
+import { experience } from '../data/profile';
 ---
 
 <Section id="experience" title="Experience">
-	<p>Experience coming soon.</p>
+	{experience.length === 0 && <p>Experience coming soon.</p>}
+	<ol class="space-y-10">
+		{experience.map((job) => (
+			<li>
+				<div class="flex flex-wrap items-baseline justify-between gap-2">
+					<h3 class="font-medium text-zinc-900 dark:text-zinc-100">
+						{job.title} · {job.company}
+					</h3>
+					<span class="text-sm">{job.start} – {job.end}</span>
+				</div>
+				<ul class="mt-3 list-disc space-y-1 pl-5">
+					{job.points.map((p) => <li>{p}</li>)}
+				</ul>
+			</li>
+		))}
+	</ol>
 </Section>

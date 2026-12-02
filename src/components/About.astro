@@ -1,7 +1,8 @@
 ---
 import Section from './Section.astro';
+import { profile } from '../data/profile';
 ---
 
 <Section id="about" title="About">
-	<p>Summary coming soon.</p>
+	<p>{profile.summary}</p>
 </Section>
