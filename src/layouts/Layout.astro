@@ -1,12 +1,13 @@
 ---
 import '../styles/global.css';
+import { profile } from '../data/profile';
 
 interface Props {
 	title?: string;
 	description?: string;
 }
 
-const { title = 'Sourabh Thakur', description = 'Portfolio of Sourabh Thakur' } = Astro.props;
+const { title = profile.name, description = `${profile.name} — ${profile.role}` } = Astro.props;
 ---
 
 <html lang="en">
