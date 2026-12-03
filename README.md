@@ -15,6 +15,7 @@ npm run dev    # http://localhost:4321
 ```sh
 npm run build    # output in dist/
 npm run preview
+npm run check    # type-check .astro and .ts files
 ```
 
 ## Structure
