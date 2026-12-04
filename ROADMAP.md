@@ -1,0 +1,84 @@
+# Roadmap
+
+Two-week plan for the portfolio. Work is a queue: each session takes the next unchecked items.
+
+## Rules for each session ("go")
+
+1. `git pull`, then take the next **2–3 unchecked, unblocked** items, top to bottom.
+2. One commit per item. Tick its box in this file in the same commit.
+3. Before each commit: `npm run check` and `npm run build` must pass.
+4. Commits use the repo's personal email (already set in local git config). No co-author tags.
+5. Push to `origin main` at the end of the session.
+6. Items marked **blocked** wait for input from Sourabh (resume, designs, settings); skip them until it arrives.
+
+## Day 1
+
+- [x] Add this roadmap
+- [ ] Replace default Astro favicon with initials
+- [ ] Add Prettier with the Astro plugin and a `format` script
+
+## Day 2
+
+- [ ] Format the codebase with Prettier
+- [ ] GitHub Actions CI: run `check` and `build` on every push
+
+## Day 3
+
+- [ ] Hero call-to-action buttons (View projects, Contact)
+- [ ] Inline SVG icons for social links in Contact
+
+## Day 4
+
+- [ ] Skills section, data-driven from `profile.ts`
+- [ ] Education section, data-driven from `profile.ts`
+- [ ] Add Skills to the header nav
+
+## Day 5
+
+- [ ] Dark-mode toggle that respects system preference and remembers the choice
+- [ ] Prevent theme flash on page load
+
+## Day 6
+
+- [ ] Highlight the active section in the header nav while scrolling
+- [ ] Use Header and Footer on the 404 page
+
+## Day 7
+
+- [ ] Deploy to GitHub Pages with a GitHub Actions workflow (**blocked**: enable Pages in repo settings → Source: GitHub Actions)
+- [ ] Set `site` in Astro config and add a sitemap
+
+## Day 8
+
+- [ ] Social share image (Open Graph image)
+- [ ] Canonical URL and `og:url` meta tags
+
+## Day 9
+
+- [ ] Fill name, role, summary and links from resume (**blocked**: resume)
+- [ ] Fill experience from resume (**blocked**: resume)
+
+## Day 10
+
+- [ ] Fill projects from resume (**blocked**: resume)
+- [ ] Fill skills and education from resume (**blocked**: resume)
+
+## Day 11
+
+- [ ] Resume PDF download button (**blocked**: resume PDF)
+- [ ] "Back to top" link in the footer
+
+## Day 12
+
+- [ ] Apply design: fonts and type scale (**blocked**: designs)
+- [ ] Apply design: colors and spacing (**blocked**: designs)
+
+## Day 13
+
+- [ ] Apply design: section layouts (**blocked**: designs)
+- [ ] Subtle entrance animations, respecting reduced motion
+
+## Day 14
+
+- [ ] Accessibility and Lighthouse pass; fix findings
+- [ ] Update README with deploy steps and how to edit content
