@@ -14,7 +14,7 @@ Two-week plan for the portfolio. Work is a queue: each session takes the next un
 ## Day 1
 
 - [x] Add this roadmap
-- [ ] Replace default Astro favicon with initials
+- [x] Replace default Astro favicon with initials
 - [ ] Add Prettier with the Astro plugin and a `format` script
 
 ## Day 2
