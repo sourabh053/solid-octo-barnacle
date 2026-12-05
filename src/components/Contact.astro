@@ -6,12 +6,19 @@ import { profile } from '../data/profile';
 <Section id="contact" title="Contact">
 	{profile.email && (
 		<p>
-			Reach me at <a href={`mailto:${profile.email}`} class="underline">{profile.email}</a>
+			Reach me at{' '}
+			<a href={`mailto:${profile.email}`} class="underline">
+				{profile.email}
+			</a>
 		</p>
 	)}
 	<ul class="mt-4 flex gap-4">
 		{profile.links.map((l) => (
-			<li><a href={l.href} class="underline" target="_blank" rel="noopener noreferrer">{l.label}</a></li>
+			<li>
+				<a href={l.href} class="underline" target="_blank" rel="noopener noreferrer">
+					{l.label}
+				</a>
+			</li>
 		))}
 	</ul>
 </Section>

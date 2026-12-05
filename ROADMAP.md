@@ -19,7 +19,7 @@ Two-week plan for the portfolio. Work is a queue: each session takes the next un
 
 ## Day 2
 
-- [ ] Format the codebase with Prettier
+- [x] Format the codebase with Prettier
 - [ ] GitHub Actions CI: run `check` and `build` on every push
 
 ## Day 3

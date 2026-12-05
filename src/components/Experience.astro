@@ -12,10 +12,14 @@ import { experience } from '../data/profile';
 					<h3 class="font-medium text-zinc-900 dark:text-zinc-100">
 						{job.title} · {job.company}
 					</h3>
-					<span class="text-sm">{job.start} – {job.end}</span>
+					<span class="text-sm">
+						{job.start} – {job.end}
+					</span>
 				</div>
 				<ul class="mt-3 list-disc space-y-1 pl-5">
-					{job.points.map((p) => <li>{p}</li>)}
+					{job.points.map((p) => (
+						<li>{p}</li>
+					))}
 				</ul>
 			</li>
 		))}

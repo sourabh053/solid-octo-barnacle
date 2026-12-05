@@ -5,9 +5,7 @@ export const profile = {
 	summary: 'Summary coming soon.',
 	location: '',
 	email: '',
-	links: [
-		{ label: 'GitHub', href: 'https://github.com/sourabh053' },
-	],
+	links: [{ label: 'GitHub', href: 'https://github.com/sourabh053' }],
 };
 
 export type Job = {
