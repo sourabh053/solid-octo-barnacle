@@ -25,7 +25,7 @@ Two-week plan for the portfolio. Work is a queue: each session takes the next un
 ## Day 3
 
 - [x] Hero call-to-action buttons (View projects, Contact)
-- [ ] Inline SVG icons for social links in Contact
+- [x] Inline SVG icons for social links in Contact
 
 ## Day 4
 
