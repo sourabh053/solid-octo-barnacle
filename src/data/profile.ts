@@ -33,3 +33,12 @@ export type SkillGroup = {
 };
 
 export const skills: SkillGroup[] = [];
+
+export type Education = {
+	school: string;
+	degree: string;
+	start: string;
+	end: string;
+};
+
+export const education: Education[] = [];
