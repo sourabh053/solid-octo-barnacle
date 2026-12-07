@@ -26,3 +26,10 @@ export type Project = {
 };
 
 export const projects: Project[] = [];
+
+export type SkillGroup = {
+	group: string;
+	items: string[];
+};
+
+export const skills: SkillGroup[] = [];

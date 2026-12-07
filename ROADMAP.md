@@ -29,7 +29,7 @@ Two-week plan for the portfolio. Work is a queue: each session takes the next un
 
 ## Day 4
 
-- [ ] Skills section, data-driven from `profile.ts`
+- [x] Skills section, data-driven from `profile.ts`
 - [ ] Education section, data-driven from `profile.ts`
 - [ ] Add Skills to the header nav
 
