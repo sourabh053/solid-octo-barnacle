@@ -1,5 +1,6 @@
 ---
 import { profile } from '../data/profile';
+import ThemeToggle from './ThemeToggle.astro';
 const links = [
 	{ href: '#about', label: 'About' },
 	{ href: '#experience', label: 'Experience' },
@@ -26,5 +27,6 @@ const links = [
 				</li>
 			))}
 		</ul>
+		<ThemeToggle />
 	</nav>
 </header>

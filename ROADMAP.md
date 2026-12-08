@@ -35,7 +35,7 @@ Two-week plan for the portfolio. Work is a queue: each session takes the next un
 
 ## Day 5
 
-- [ ] Dark-mode toggle that respects system preference and remembers the choice
+- [x] Dark-mode toggle that respects system preference and remembers the choice
 - [ ] Prevent theme flash on page load
 
 ## Day 6

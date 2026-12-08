@@ -1,0 +1,49 @@
+<button
+	id="theme-toggle"
+	type="button"
+	aria-label="Toggle dark mode"
+	class="rounded-md p-1.5 hover:bg-zinc-100 dark:hover:bg-zinc-800"
+>
+	<!-- Sun: shown in dark mode -->
+	<svg
+		viewBox="0 0 24 24"
+		class="hidden h-4 w-4 dark:block"
+		fill="none"
+		stroke="currentColor"
+		stroke-width="2"
+		aria-hidden="true"
+	>
+		<circle cx="12" cy="12" r="4"></circle>
+		<path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+	</svg>
+	<!-- Moon: shown in light mode -->
+	<svg
+		viewBox="0 0 24 24"
+		class="h-4 w-4 dark:hidden"
+		fill="none"
+		stroke="currentColor"
+		stroke-width="2"
+		aria-hidden="true"
+	>
+		<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+	</svg>
+</button>
+
+<script>
+	const root = document.documentElement;
+	let saved: string | null = null;
+	try {
+		saved = localStorage.getItem('theme');
+	} catch {}
+	root.classList.toggle(
+		'dark',
+		saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches,
+	);
+
+	document.getElementById('theme-toggle')?.addEventListener('click', () => {
+		const dark = root.classList.toggle('dark');
+		try {
+			localStorage.setItem('theme', dark ? 'dark' : 'light');
+		} catch {}
+	});
+</script>
