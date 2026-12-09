@@ -41,7 +41,7 @@ Two-week plan for the portfolio. Work is a queue: each session takes the next un
 ## Day 6
 
 - [x] Highlight the active section in the header nav while scrolling
-- [ ] Use Header and Footer on the 404 page
+- [x] Use Header and Footer on the 404 page
 
 ## Day 7
 
