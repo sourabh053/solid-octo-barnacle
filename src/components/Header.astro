@@ -21,7 +21,11 @@ const links = [
 		<ul class="flex min-w-0 gap-3 overflow-x-auto text-sm whitespace-nowrap sm:gap-6">
 			{links.map((l) => (
 				<li>
-					<a href={l.href} class="hover:text-zinc-500">
+					<a
+						href={l.href}
+						data-nav-link
+						class="hover:text-zinc-500 aria-[current=location]:font-semibold aria-[current=location]:text-zinc-900 dark:aria-[current=location]:text-white"
+					>
 						{l.label}
 					</a>
 				</li>
@@ -30,3 +34,23 @@ const links = [
 		<ThemeToggle />
 	</nav>
 </header>
+
+<script>
+	// Mark the nav link of the section crossing the middle of the viewport.
+	const links = document.querySelectorAll<HTMLAnchorElement>('[data-nav-link]');
+	const byId = new Map([...links].map((a) => [a.hash.slice(1), a]));
+	const observer = new IntersectionObserver(
+		(entries) => {
+			for (const e of entries) {
+				if (!e.isIntersecting) continue;
+				links.forEach((a) => a.removeAttribute('aria-current'));
+				byId.get(e.target.id)?.setAttribute('aria-current', 'location');
+			}
+		},
+		{ rootMargin: '-50% 0px -50% 0px' },
+	);
+	byId.forEach((_, id) => {
+		const section = document.getElementById(id);
+		if (section) observer.observe(section);
+	});
+</script>
