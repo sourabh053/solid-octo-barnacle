@@ -66,7 +66,7 @@ Two-week plan for the portfolio. Work is a queue: each session takes the next un
 ## Day 11
 
 - [ ] Resume PDF download button (**blocked**: resume PDF)
-- [ ] "Back to top" link in the footer
+- [x] "Back to top" link in the footer
 
 ## Day 12
 

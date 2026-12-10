@@ -2,6 +2,13 @@
 import { profile } from '../data/profile';
 ---
 
-<footer class="border-t border-zinc-200 py-8 text-center text-sm text-zinc-500 dark:border-zinc-800">
-	© {new Date().getFullYear()} {profile.name}
+<footer class="border-t border-zinc-200 py-8 text-sm text-zinc-500 dark:border-zinc-800">
+	<div class="mx-auto flex max-w-3xl items-center justify-between px-6">
+		<span>
+			© {new Date().getFullYear()} {profile.name}
+		</span>
+		<a href="#top" class="hover:text-zinc-900 dark:hover:text-white">
+			Back to top ↑
+		</a>
+	</div>
 </footer>
