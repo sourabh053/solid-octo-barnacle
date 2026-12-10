@@ -76,7 +76,7 @@ Two-week plan for the portfolio. Work is a queue: each session takes the next un
 ## Day 13
 
 - [ ] Apply design: section layouts (**blocked**: designs)
-- [ ] Subtle entrance animations, respecting reduced motion
+- [x] Subtle entrance animations, respecting reduced motion
 
 ## Day 14
 
