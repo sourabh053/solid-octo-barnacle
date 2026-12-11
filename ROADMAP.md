@@ -88,7 +88,7 @@ Two-week plan for the portfolio. Work is a queue: each session takes the next un
 Added Dec 11 while Pages, resume and designs are pending. Taken in order like the days above.
 
 - [x] Extend roadmap with unblocked tasks
-- [ ] Visible focus styles for keyboard users
+- [x] Visible focus styles for keyboard users
 - [ ] Label the home link and main nav for screen readers
 - [ ] Keep browser theme-color in sync with the dark-mode toggle
 - [ ] Hide the theme toggle when JavaScript is disabled
