@@ -35,6 +35,9 @@
 
 	document.getElementById('theme-toggle')?.addEventListener('click', () => {
 		const dark = root.classList.toggle('dark');
+		document
+			.querySelectorAll('meta[name="theme-color"]')
+			.forEach((m) => m.setAttribute('content', dark ? '#09090b' : '#ffffff'));
 		try {
 			localStorage.setItem('theme', dark ? 'dark' : 'light');
 		} catch {}

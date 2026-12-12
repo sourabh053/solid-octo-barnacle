@@ -28,10 +28,12 @@ const { title = profile.name, description = `${profile.name} — ${profile.role}
 			try {
 				saved = localStorage.getItem('theme');
 			} catch {}
-			document.documentElement.classList.toggle(
-				'dark',
-				saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches,
-			);
+			const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+			document.documentElement.classList.toggle('dark', dark);
+			// Browser UI color follows the chosen theme, not just the OS setting.
+			document
+				.querySelectorAll('meta[name="theme-color"]')
+				.forEach((m) => m.setAttribute('content', dark ? '#09090b' : '#ffffff'));
 		</script>
 	</head>
 	<body class="min-h-screen bg-white text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100">
