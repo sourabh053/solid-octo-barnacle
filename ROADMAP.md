@@ -93,7 +93,7 @@ Added Dec 11 while Pages, resume and designs are pending. Taken in order like th
 - [x] Keep browser theme-color in sync with the dark-mode toggle
 - [x] Hide the theme toggle when JavaScript is disabled
 - [x] Dependabot for npm and GitHub Actions
-- [ ] Recommend Prettier and Tailwind VS Code extensions
+- [x] Recommend Prettier and Tailwind VS Code extensions
 - [ ] Make internal links work under a base path (for GitHub Pages project URLs)
 - [ ] Print stylesheet so the page prints cleanly
 - [ ] Update dependencies within their version ranges
