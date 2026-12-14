@@ -94,7 +94,7 @@ Added Dec 11 while Pages, resume and designs are pending. Taken in order like th
 - [x] Hide the theme toggle when JavaScript is disabled
 - [x] Dependabot for npm and GitHub Actions
 - [x] Recommend Prettier and Tailwind VS Code extensions
-- [ ] Make internal links work under a base path (for GitHub Pages project URLs)
+- [x] Make internal links work under a base path (for GitHub Pages project URLs)
 - [ ] Print stylesheet so the page prints cleanly
 - [ ] Update dependencies within their version ranges
 - [ ] Single `npm run ci` script used by the CI workflow
