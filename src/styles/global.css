@@ -1,6 +1,13 @@
 @import 'tailwindcss';
 
-@custom-variant dark (&:where(.dark, .dark *));
+/* Dark styles apply on screen only, so printing always uses the light theme. */
+@custom-variant dark {
+	@media screen {
+		&:where(.dark, .dark *) {
+			@slot;
+		}
+	}
+}
 
 html {
 	scroll-behavior: smooth;
@@ -36,4 +43,16 @@ html {
 	outline: 2px solid currentColor;
 	outline-offset: 3px;
 	border-radius: 2px;
+}
+
+@media print {
+	.reveal {
+		animation: none;
+	}
+
+	/* Show where external links go on paper. */
+	main a[href^='http']::after {
+		content: ' (' attr(href) ')';
+		font-size: 0.8em;
+	}
 }
