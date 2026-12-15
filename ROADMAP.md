@@ -97,6 +97,6 @@ Added Dec 11 while Pages, resume and designs are pending. Taken in order like th
 - [x] Make internal links work under a base path (for GitHub Pages project URLs)
 - [x] Print stylesheet so the page prints cleanly
 - [ ] Update dependencies within their version ranges
-- [ ] Single `npm run ci` script used by the CI workflow
+- [x] Single `npm run ci` script used by the CI workflow
 - [ ] README: how to edit site content
 - [ ] JSON-LD Person structured data for search engines
