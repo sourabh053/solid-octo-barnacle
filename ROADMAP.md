@@ -98,5 +98,5 @@ Added Dec 11 while Pages, resume and designs are pending. Taken in order like th
 - [x] Print stylesheet so the page prints cleanly
 - [ ] Update dependencies within their version ranges
 - [x] Single `npm run ci` script used by the CI workflow
-- [ ] README: how to edit site content
+- [x] README: how to edit site content
 - [ ] JSON-LD Person structured data for search engines
