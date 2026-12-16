@@ -9,9 +9,21 @@ import Education from '../components/Education.astro';
 import Projects from '../components/Projects.astro';
 import Contact from '../components/Contact.astro';
 import Footer from '../components/Footer.astro';
+import { profile } from '../data/profile';
+
+// Structured data so search engines know who this page is about.
+const person = {
+	'@context': 'https://schema.org',
+	'@type': 'Person',
+	name: profile.name,
+	jobTitle: profile.role,
+	...(profile.email && { email: profile.email }),
+	sameAs: profile.links.map((l) => l.href),
+};
 ---
 
 <Layout>
+	<script slot="head" type="application/ld+json" set:html={JSON.stringify(person)} />
 	<Header />
 	<main id="main" class="mx-auto max-w-3xl px-6">
 		<Hero />

@@ -43,6 +43,7 @@ const { title = profile.name, description = `${profile.name} — ${profile.role}
 				.querySelectorAll('meta[name="theme-color"]')
 				.forEach((m) => m.setAttribute('content', dark ? '#09090b' : '#ffffff'));
 		</script>
+		<slot name="head" />
 	</head>
 	<body class="min-h-screen bg-white text-zinc-900 antialiased dark:bg-zinc-950 dark:text-zinc-100">
 		<a
