@@ -80,7 +80,7 @@ Two-week plan for the portfolio. Work is a queue: each session takes the next un
 
 ## Day 14
 
-- [ ] Accessibility and Lighthouse pass; fix findings
+- [ ] Accessibility and Lighthouse pass; fix findings (manual pass done Dec 17: contrast + labels fixed; Lighthouse run still pending)
 - [ ] Update README with deploy steps and how to edit content
 
 ## Extra (unblocked)
