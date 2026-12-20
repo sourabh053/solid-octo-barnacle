@@ -61,7 +61,7 @@ Two-week plan for the portfolio. Work is a queue: each session takes the next un
 ## Day 10
 
 - [x] Fill projects from resume (**blocked**: resume)
-- [ ] Fill skills and education from resume (**blocked**: resume)
+- [x] Fill skills and education from resume (**blocked**: resume)
 
 ## Day 11
 

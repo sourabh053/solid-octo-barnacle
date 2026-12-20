@@ -105,7 +105,54 @@ export type SkillGroup = {
 	items: string[];
 };
 
-export const skills: SkillGroup[] = [];
+export const skills: SkillGroup[] = [
+	{
+		group: 'AI & LLMs',
+		items: [
+			'AI Agents',
+			'Multi-Agent Systems',
+			'RAG',
+			'Vector Search',
+			'Embeddings',
+			'Tool Calling',
+			'MCP',
+			'Prompt Engineering',
+			'Human-in-the-Loop',
+			'OpenAI',
+			'Gemini',
+			'Claude',
+			'AWS Bedrock',
+		],
+	},
+	{ group: 'Languages', items: ['Python', 'TypeScript', 'JavaScript', 'SQL'] },
+	{
+		group: 'Backend',
+		items: [
+			'FastAPI',
+			'Node.js',
+			'Express.js',
+			'Hono',
+			'REST APIs',
+			'OpenAPI',
+			'Webhooks',
+			'Microservices',
+		],
+	},
+	{ group: 'Frontend', items: ['React', 'Next.js', 'Redux', 'Tailwind CSS', 'Material UI'] },
+	{ group: 'Data', items: ['MongoDB', 'Redis', 'MySQL', 'OpenSearch'] },
+	{
+		group: 'Cloud & DevOps',
+		items: [
+			'Docker',
+			'AWS (Lambda, S3)',
+			'Kubernetes (basic)',
+			'CI/CD',
+			'Testing',
+			'Observability',
+			'Git',
+		],
+	},
+];
 
 export type Education = {
 	school: string;
@@ -114,4 +161,17 @@ export type Education = {
 	end: string;
 };
 
-export const education: Education[] = [];
+export const education: Education[] = [
+	{
+		school: 'Scaler Academy',
+		degree: 'Software Engineering Program — Full-Stack Development, DSA, System Design (LLD/HLD)',
+		start: 'Sep 2022',
+		end: 'Jul 2024',
+	},
+	{
+		school: 'Himachal Pradesh Technical University',
+		degree: 'B.Tech in Civil Engineering',
+		start: '2016',
+		end: '2020',
+	},
+];
