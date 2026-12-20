@@ -55,7 +55,50 @@ export type Project = {
 	href?: string;
 };
 
-export const projects: Project[] = [];
+export const projects: Project[] = [
+	{
+		name: 'Documentation Automation Agents',
+		description:
+			'Multi-agent system that listens to GitHub PR and Jira webhooks, finds affected docs with RAG over a Redis vector index, and drafts Markdown updates for human review. ~70% less manual documentation work.',
+		tech: ['Python', 'RAG', 'Redis Vector Search', 'Webhooks'],
+	},
+	{
+		name: 'Slack-to-Jira AI Agent',
+		description:
+			'Summarizes Slack threads, flags duplicate tickets with semantic search and proposes structured Jira tickets. ~50% less ticket-reporting effort.',
+		tech: ['FastAPI', 'Redis', 'OpenAI', 'Slack API'],
+	},
+	{
+		name: 'AI Error-Diagnosis Agent',
+		description:
+			'Autonomous agent that uses LLM tool calling to read stack traces, code and metrics, then sends root-cause analysis and file-level fixes to Slack and email. ~25% lower MTTR.',
+		tech: ['Claude', 'Python', 'FastAPI', 'Tool Calling'],
+	},
+	{
+		name: 'AI Agent Billing Platform',
+		description:
+			'Usage-based billing for an AI agent: event ledger of every billable action, plan-based credits and rate limits in Redis, and an admin dashboard over 10K+ daily events.',
+		tech: ['React', 'TypeScript', 'FastAPI', 'MongoDB', 'Redis'],
+	},
+	{
+		name: 'AI Email Generator',
+		description:
+			'Turns marketing creatives into responsive HTML emails that render in Gmail and Outlook, via a provider-agnostic LLM client. Days of work down to 15–20 minutes.',
+		tech: ['React', 'TypeScript', 'Node.js', 'Hono', 'Gemini', 'OpenAI'],
+	},
+	{
+		name: 'Bulk Migration Platform',
+		description:
+			'Moves loyalty configurations (coupons, promotions, rewards) from UAT to production in bulk, with drafts, dependency checks, source-to-target comparison and reports.',
+		tech: ['React', 'FastAPI', 'MongoDB'],
+	},
+	{
+		name: 'AI Fashion Recommender — Top 5, AWS × Capillary GenAI Hackathon',
+		description:
+			'Tags ~480 catalog products with GPT-4.1 vision, matches them to purchase history through an OpenSearch kNN index, and emails each customer GPT-4o-generated outfit images.',
+		tech: ['Python', 'FastAPI', 'AWS OpenSearch', 'Lambda', 'S3', 'OpenAI'],
+	},
+];
 
 export type SkillGroup = {
 	group: string;
