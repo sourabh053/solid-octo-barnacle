@@ -20,7 +20,33 @@ export type Job = {
 	points: string[];
 };
 
-export const experience: Job[] = [];
+export const experience: Job[] = [
+	{
+		company: 'Capillary Technologies',
+		title: 'Software Development Engineer',
+		start: 'Jun 2024',
+		end: 'Present',
+		points: [
+			'Architected a multi-agent documentation automation system that uses RAG and Redis vector search to find docs affected by GitHub PRs and Jira tickets, drafts Markdown updates and supports human-in-the-loop review — cutting manual documentation effort by ~70%.',
+			'Built a Slack-to-Jira AI agent (FastAPI, Redis, OpenAI) that summarizes threads, detects duplicate tickets through semantic search and suggests structured tickets — cutting ticket-reporting effort by ~50%.',
+			'Engineered an autonomous error-diagnosis agent (Claude, Python, FastAPI) that uses LLM tool calling over stack traces, code and metrics to deliver root-cause analysis and file-level fixes via Slack and email — reducing MTTR by ~25%.',
+			'Designed and solely owned the usage-based billing platform for the company’s AI agent (React, TypeScript, FastAPI, MongoDB, Redis): an event ledger of every billable action, usage and billing APIs, and an admin dashboard across 10K+ daily events.',
+			'Implemented Redis-based credits and rate limiting for Pilot, Team and Enterprise plans, enforcing session, weekly and monthly limits on every agent request.',
+			'Automated marketing email creation with an AI generator that turns creatives into responsive HTML emails for Gmail and Outlook, built on a provider-agnostic LLM client over Gemini and OpenAI — from several days to 15–20 minutes.',
+			'Spearheaded a bulk migration platform (React, FastAPI, MongoDB) that replaces one-by-one migration of loyalty configurations from UAT to production, with drafts, dependency checks, source-to-target comparison and reports; mentored a junior engineer.',
+			'Delivered client-facing React/Redux apps with RBAC and SSO, improved performance with code splitting, lazy loading and list virtualization, and strengthened quality with tests, OpenAPI docs, CI/CD and observability.',
+		],
+	},
+	{
+		company: 'MountBlue Technologies',
+		title: 'Software Development Trainee',
+		start: 'Mar 2024',
+		end: 'Jun 2024',
+		points: [
+			'Built full-stack React and Node.js/Express apps with authentication and REST APIs in a selective, interview-based training program with regular code reviews.',
+		],
+	},
+];
 
 export type Project = {
 	name: string;
