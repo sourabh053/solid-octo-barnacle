@@ -55,7 +55,7 @@ Two-week plan for the portfolio. Work is a queue: each session takes the next un
 
 ## Day 9
 
-- [ ] Fill name, role, summary and links from resume (**blocked**: resume)
+- [x] Fill name, role, summary and links from resume (**blocked**: resume)
 - [ ] Fill experience from resume (**blocked**: resume)
 
 ## Day 10
