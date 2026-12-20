@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://sourabh053.github.io/solid-octo-barnacle/sitemap-index.xml

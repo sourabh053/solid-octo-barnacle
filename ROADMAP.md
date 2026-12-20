@@ -46,7 +46,7 @@ Two-week plan for the portfolio. Work is a queue: each session takes the next un
 ## Day 7
 
 - [x] Deploy to GitHub Pages with a GitHub Actions workflow (**blocked**: enable Pages in repo settings → Source: GitHub Actions)
-- [ ] Set `site` in Astro config and add a sitemap
+- [x] Set `site` in Astro config and add a sitemap
 
 ## Day 8
 
