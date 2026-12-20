@@ -51,7 +51,7 @@ Two-week plan for the portfolio. Work is a queue: each session takes the next un
 ## Day 8
 
 - [ ] Social share image (Open Graph image)
-- [ ] Canonical URL and `og:url` meta tags
+- [x] Canonical URL and `og:url` meta tags
 
 ## Day 9
 
